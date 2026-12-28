@@ -186,3 +186,9 @@ deployment, fetch data, optimize and train again.
 - Very small datasets give weaker results.
 - Switch between light and dark mode with the button at the top right. The choice is kept in the address
   (`?theme=dark`).
+
+## Contributors
+
+- Muhammad Nouman Asif (@hmnoumanasif)
+- Muhammad Nabeel Sohail (@muhammadnabeel-ai)
+- Muhammad Sami Ullah (@su9447988-byte)
