@@ -8,10 +8,10 @@ and CSV, and trains one PyTorch network with two outputs. A Streamlit app runs e
 
 | Output | Classes | Label built from |
 |---|---|---|
-| Current popularity | Unpopular, Moderately Popular, Popular | Average of the download and like percentiles |
-| Future potential | Low, Moderate, High Potential | (log downloads + log likes) / √(model age in days) |
+| Current popularity | Unpopular, Moderately Popular  , Popular | Average of the download and like percentiles |
+| Future potential | Low, Moderate, High Potential | (log downloads + log likes) / √(model age in days) | 
 
-**Dataset (why it fits).** Real, public, frequently changing and in need of cleaning.
+**Dataset (why it fits).** Real, public, frequently    changing and in need of cleaning.
 
 | Source | Content | Key needed |
 |---|---|---|
